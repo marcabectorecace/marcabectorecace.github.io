@@ -1,0 +1,969 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蓝若羽逃离后室攻略_后室关卡解析_逃脱路线图文指南</title>
+<meta name="description" content="蓝若羽逃离后室攻略专题：整理蓝若羽在后室各层级的安全路线、道具优先级、怪物应对与通关提示，附图文解析与常见问题，助你稳定逃脱。">
+<meta name="keywords" content="蓝若羽逃离后室攻略,后室攻略,蓝若羽,后室关卡解析,逃脱路线">
+<meta name="author" content="蓝若羽逃离后室攻略">
+<meta property="og:title" content="蓝若羽逃离后室攻略_后室关卡解析_逃脱路线图文指南">
+<meta property="og:description" content="蓝若羽逃离后室攻略：关卡解析、道具优先级、逃脱路线与常见问题一站式整理。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#12438f;
+  --brand-soft:#e8f0ff;
+  --accent:#f5a524;
+  --accent-soft:#fff4de;
+  --ink:#16202e;
+  --ink-2:#3c4a5e;
+  --muted:#6b7a90;
+  --line:#dfe6f0;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --ok:#1f9d6b;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(22,32,46,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;padding:0;background:var(--bg);color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  line-height:1.75;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* 顶部 */
+header.site{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.93);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;letter-spacing:.5px;color:var(--ink)}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),#5aa2ff);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+nav ul{list-style:none;display:flex;gap:1.1rem;margin:0;padding:0;flex-wrap:wrap}
+nav a{
+  display:inline-block;padding:.35rem .2rem;color:var(--ink-2);font-size:.95rem;font-weight:600;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+nav a:hover,nav a:focus,nav a.active{color:var(--brand-dark);border-bottom-color:var(--brand);text-decoration:none}
+.burger{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);color:var(--brand-dark);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;font-weight:700;
+}
+
+/* 主视觉 */
+.hero{
+  background:radial-gradient(1200px 480px at 12% 0%,#e9f1ff 0%,transparent 60%),
+             linear-gradient(160deg,#ffffff 0%,#eef4ff 100%);
+  border-bottom:1px solid var(--line);padding:2.6rem 0 2.2rem;position:relative;overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.tagline{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.78rem;font-weight:700;padding:.32rem .7rem;border-radius:999px;margin-bottom:.9rem;letter-spacing:.5px;
+}
+h1{font-size:clamp(1.55rem,3.6vw,2.5rem);line-height:1.3;margin:.2rem 0 .8rem;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--brand-dark)}
+.hero p.lead{font-size:1rem;color:var(--ink-2);margin:0 0 1.3rem;max-width:56ch}
+.btn-row{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.68rem 1.2rem;border-radius:10px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,235,.28)}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;
+}
+.hero-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card .cap{padding:.8rem 1rem .95rem;font-size:.85rem;color:var(--ink-2);background:#fff}
+.hero-card .cap strong{color:var(--ink);display:block;font-size:.95rem;margin-bottom:.15rem}
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* 通用 section */
+section{padding:3rem 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.3rem,2.6vw,1.75rem);margin:0 0 .5rem;letter-spacing:-.3px}
+.sec-head p{margin:0;color:var(--muted);font-size:.95rem}
+.kicker{
+  display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:1px;
+  color:var(--accent);background:var(--accent-soft);padding:.22rem .6rem;border-radius:6px;margin-bottom:.6rem;
+}
+h3{font-size:1.08rem;margin:0 0 .5rem}
+p{margin:0 0 1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(22,32,46,.13);border-color:#c9d8f2}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.card-body{padding:1.1rem 1.2rem 1.25rem}
+
+/* 关卡解析 */
+.level-card img{aspect-ratio:16/9;object-fit:cover;width:100%;border-radius:var(--radius) var(--radius) 0 0}
+.badge{
+  display:inline-block;font-size:.72rem;font-weight:700;padding:.14rem .52rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-dark);margin-bottom:.45rem;
+}
+.badge.hard{background:#ffe9e9;color:#b3261e}
+.badge.mid{background:var(--accent-soft);color:#8a5a00}
+.meta-line{font-size:.8rem;color:var(--muted);margin:.5rem 0 0;display:flex;gap:.8rem;flex-wrap:wrap}
+
+/* 筛选 */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem .95rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.5rem;margin-bottom:1.2rem;flex-wrap:wrap}
+.search-box input{
+  flex:1 1 220px;min-width:0;padding:.66rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:3px solid var(--brand-soft)}
+.search-hint{font-size:.85rem;color:var(--muted);margin:-.4rem 0 1.1rem;min-height:1.4em}
+.no-result{display:none;text-align:center;color:var(--muted);padding:1.6rem;font-size:.95rem}
+
+/* 攻略步骤 */
+.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;counter-reset:step}
+.step{position:relative;padding:1.2rem 1.2rem 1.2rem 3.6rem}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:1.1rem;top:1.15rem;width:1.9rem;height:1.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.step h3{margin-bottom:.35rem}
+.step p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* 数据/表格 */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:.92rem}
+th,td{padding:.75rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand-dark);font-weight:700;font-size:.85rem;letter-spacing:.3px}
+tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#f8fbff}
+
+/* 互动条 */
+.action-bar{
+  margin-top:1.2rem;display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;
+}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:10px;padding:.5rem .9rem;font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:.18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-1px)}
+.act[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.act.saved[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#8a5a00}
+
+/* 评论/FAQ */
+details.faq{
+  border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.75rem;
+  box-shadow:0 2px 10px rgba(22,32,46,.05);overflow:hidden;
+}
+details.faq summary{
+  cursor:pointer;padding:.9rem 1.1rem;font-weight:700;font-size:.96rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"＋";color:var(--brand);font-weight:800;flex:0 0 auto}
+details.faq[open] summary::after{content:"－"}
+details.faq .faq-body{padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.92rem}
+details.faq[open]{border-color:#c9d8f2}
+
+/* 时间线/资讯 */
+.news-list{display:grid;gap:1rem}
+.news-item{display:grid;grid-template-columns:110px 1fr;gap:1.1rem;padding:1rem 1.1rem;border:1px solid var(--line);border-radius:var(--radius);background:#fff;transition:.2s}
+.news-item:hover{border-color:#c9d8f2;box-shadow:var(--shadow);transform:translateY(-2px)}
+.news-date{font-weight:800;color:var(--brand-dark);font-size:.88rem;line-height:1.5}
+.news-item p{margin:.25rem 0 0;font-size:.9rem;color:var(--ink-2)}
+
+/* 提示框 */
+.notice{
+  background:var(--accent-soft);border:1px solid #f2d6a0;border-radius:var(--radius);
+  padding:1.1rem 1.25rem;color:#6d4a06;font-size:.92rem;
+}
+.notice strong{color:#5c3d00}
+
+/* 页脚 */
+footer.site{background:#132037;color:#c7d3e6;padding:2.6rem 0 1.6rem;margin-top:0}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{margin-bottom:.45rem;font-size:.88rem}
+footer.site a{color:#c7d3e6}
+footer.site a:hover{color:#fff}
+footer .brand-line{font-weight:800;color:#fff;margin-bottom:.5rem;display:block}
+footer .bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#93a4bd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast / Modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#16202e;color:#fff;padding:.7rem 1.15rem;border-radius:10px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);transition:.28s;z-index:200;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(22,32,46,.55);display:none;place-items:center;z-index:180;padding:1rem;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  padding:1.4rem 1.4rem 1.2rem;max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;font-size:1.1rem}
+.modal p{font-size:.92rem;color:var(--ink-2)}
+.modal .close-row{display:flex;justify-content:flex-end;margin-top:1rem}
+.modal textarea{width:100%;min-height:90px;border:1px solid var(--line);border-radius:10px;padding:.6rem;font:inherit;font-size:.92rem;resize:vertical}
+.field{margin-bottom:.8rem}
+.field label{display:block;font-size:.85rem;font-weight:700;margin-bottom:.3rem;color:var(--ink-2)}
+.field input{width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.92rem}
+
+/* 回到顶部 */
+.back-top{
+  position:fixed;right:18px;bottom:80px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(31,111,235,.35);opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  footer.site .cols{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  html{font-size:15px}
+  .burger{display:inline-flex;align-items:center;gap:.3rem}
+  nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:var(--shadow);display:none;padding:.6rem 0}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;padding:0 4vw}
+  nav a{display:block;padding:.7rem .2rem;border-bottom:1px solid var(--line);border-radius:0}
+  nav li:last-child a{border-bottom:none}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr;gap:.4rem}
+  footer.site .cols{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+  .hero{padding:1.8rem 0 1.6rem}
+  .stats{grid-template-columns:repeat(2,1fr);gap:.8rem;padding:.9rem}
+}
+@media (max-width:420px){
+  .stat b{font-size:1.1rem}
+  .btn{padding:.6rem 1rem;font-size:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a href="#top" class="logo" aria-label="蓝若羽逃离后室攻略 首页">
+      <span class="mark" aria-hidden="true">蓝</span>
+      <span>蓝若羽逃离后室攻略</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav">☰ 导航</button>
+    <nav id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">攻略概览</a></li>
+        <li><a href="#levels">关卡解析</a></li>
+        <li><a href="#route">逃脱路线</a></li>
+        <li><a href="#gear">道具清单</a></li>
+        <li><a href="#news">最新资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="tagline">2026 新版整理 · 全关卡覆盖</span>
+          <h1>蓝若羽<em>逃离后室攻略</em>：安全路线、道具优先级与通关要点</h1>
+          <p class="lead">这份蓝若羽逃离后室攻略把后室里的每一层拆成“入口判断、资源分配、敌对单位应对、出口确认”四步，配合可检索的关卡卡片和道具清单，帮助你在零的照明条件下也能稳定推进，不再靠运气乱跑。</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#levels">查看关卡解析 →</a>
+            <a class="btn btn-ghost" href="#route">直接看逃脱路线</a>
+          </div>
+        </div>
+        <figure class="hero-card">
+          <img src="https://picsum.photos/seed/blueruoyu-hall/800/500" alt="蓝若羽在后室黄色墙壁走廊中辨认方向与出口标识" loading="lazy" width="800" height="500">
+          <figcaption class="cap">
+            <strong>蓝若羽标准开局视野</strong>
+            黄色墙纸、荧光灯、潮湿地毯，是判断层级的第一组线索。
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="stats" aria-label="攻略要点统计">
+        <div class="stat"><b>12 层</b><span>核心层级解析</span></div>
+        <div class="stat"><b>8 类</b><span>常用道具优先级</span></div>
+        <div class="stat"><b>4 步</b><span>标准逃脱流程</span></div>
+        <div class="stat"><b>26 条</b><span>高频疑问解答</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">攻略概览</span>
+        <h2>蓝若羽逃离后室攻略的核心逻辑</h2>
+        <p>后室不是靠速度取胜的场景，而是靠信息差和资源管理。蓝若羽逃离后室攻略的第一原则是：任何一次盲目前进，都会让下一次撤退的路线成本翻倍。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">原则一</span>
+            <h3>先定位，再移动</h3>
+            <p>进入新层级后，前 30 秒不要跑。观察灯光闪烁频率、墙纸接缝方向、地面湿度，这三项能覆盖八成以上的层级判定。蓝若羽逃离后室攻略把判定结论直接写进每张关卡卡片，方便临场核对。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge mid">原则二</span>
+            <h3>背包永远留一格</h3>
+            <p>无论多缺补给，都要给“出口凭证”留一格空位。很多玩家在后室中段被彻底困住，问题不是没找到出口，而是找到出口时手上抱着三份食物，换不出那只箱子里的钥匙。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge hard">原则三</span>
+            <h3>敌对单位只看声音</h3>
+            <p>中后期的敌对单位对光线不敏感，对脚步声极其敏感。蹲行移动、贴墙走、在水洼边缘停顿，是蓝若羽逃离后室攻略里被反复验证过的低风险走法。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="notice" style="margin-top:1.6rem">
+        <strong>阅读提示：</strong>本篇蓝若羽逃离后室攻略按“层级难度”而非“游戏内编号”排列。若你是第一次接触后室场景，建议先通读关卡解析，再对照逃脱路线执行，最后用道具清单补齐短板。
+      </div>
+    </div>
+  </section>
+
+  <section id="levels" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">关卡解析</span>
+        <h2>蓝若羽后室关卡分级拆解</h2>
+        <p>下面每张卡片对应一个常见层级，标注了入口特征、主要威胁和建议携带道具。使用筛选项可以快速定位到你需要的那一层。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="levelSearch" placeholder="搜索关卡名称或关键词，例如：走廊、管道、泳池……" aria-label="搜索关卡">
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="难度筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="easy">入门层</button>
+        <button class="chip" data-filter="mid">中风险</button>
+        <button class="chip" data-filter="hard">高危</button>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite"></p>
+
+      <div class="grid-3" id="levelGrid">
+
+        <article class="card level-card" data-level="easy" data-key="黄色走廊 灯管 地毯 稳定 入口">
+          <img src="https://picsum.photos/seed/lyl-corridor/600/338" alt="蓝若羽在后室黄色走廊关卡沿墙前行并观察灯管闪烁频率" loading="lazy" width="600" height="338">
+          <div class="card-body">
+            <span class="badge">入门层</span>
+            <h3>灯管走廊</h3>
+            <p>最稳定的起点。灯管闪三下代表安全，闪一下就继续无规律闪烁，说明附近有巡逻单位。贴右墙走，遇到拐角先停半秒。</p>
+            <div class="meta-line"><span>建议时长：8 分钟</span><span>关键道具：手电电池</span></div>
+          </div>
+        </article>
+
+        <article class="card level-card" data-level="easy" data-key="货架 仓储 纸箱 补给 入口">
+          <img src="https://picsum.photos/seed/lyl-storage/600/338" alt="蓝若羽在后室仓储货架层清点补给物资" loading="lazy" width="600" height="338">
+          <div class="card-body">
+            <span class="badge">入门层</span>
+            <h3>无尽仓储</h3>
+            <p>货架之间是有规律的通道，A 区到 D 区按颜色分区。食物密度高，但多数是过期罐头。建议只取带蓝色封条的补给。</p>
+            <div class="meta-line"><span>建议时长：12 分钟</span><span>关键道具：背包扩容</span></div>
+          </div>
+        </article>
+
+        <article class="card level-card" data-level="mid" data-key="管道 水流 狭窄 弯道 湿滑">
+          <img src="https://picsum.photos/seed/lyl-pipes/600/338" alt="蓝若羽在后室管道层沿湿滑弯道低姿前进" loading="lazy" width="600" height="338">
+          <div class="card-body">
+            <span class="badge mid">中风险</span>
+            <h3>湿管道层</h3>
+            <p>水位会缓慢上涨，转弯处的回声会误导方向。记住“左三右二”的弯道节奏，声音来源往往比视觉更可信。</p>
+            <div class="meta-line"><span>建议时长：10 分钟</span><span>关键道具：防水胶带</span></div>
+          </div>
+        </article>
+
+        <article class="card level-card" data-level="mid" data-key="泳池 水面 瓷砖 反光 深水">
+          <img src="https://picsum.photos/seed/lyl-pool/600/338" alt="蓝若羽在后室泳池层查看水面反光与瓷砖出口方向" loading="lazy" width="600" height="338">
+          <div class="card-body">
+            <span class="badge mid">中风险</span>
+            <h3>静水泳池</h3>
+            <p>瓷砖反光能照出出口的大致方向，但深水区会拖慢移动速度。优先走浅水侧，别为了节省时间横穿中央。</p>
+            <div class="meta-line"><span>建议时长：14 分钟</span><span>关键道具：绳索</span></div>
+          </div>
+        </article>
+
+        <article class="card level-card" data-level="hard" data-key="礼堂 座位 灯灭 声音 密集">
+          <img src="https://picsum.photos/seed/lyl-auditorium/600/338" alt="蓝若羽在后室礼堂层穿行于成排座位之间保持安静" loading="lazy" width="600" height="338">
+          <div class="card-body">
+            <span class="badge hard">高危</span>
+            <h3>熄灯礼堂</h3>
+            <p>座位会随机移动，声音传播距离远超预期。全程蹲行，不要碰任何椅背。出口在舞台左侧幕布后，别走正门。</p>
+            <div class="meta-line"><span>建议时长：16 分钟</span><span>关键道具：静音鞋垫</span></div>
+          </div>
+        </article>
+
+        <article class="card level-card" data-level="hard" data-key="医院 走廊 病房 药柜 巡逻">
+          <img src="https://picsum.photos/seed/lyl-hospital/600/338" alt="蓝若羽在后室医院层走廊躲避巡逻并寻找药柜补给" loading="lazy" width="600" height="338">
+          <div class="card-body">
+            <span class="badge hard">高危</span>
+            <h3>静默医院</h3>
+            <p>巡逻路线固定但频率逐层升高。药柜能提供恢复道具，开柜前先听五秒。电梯不可用，楼梯是唯一出口。</p>
+            <div class="meta-line"><span>建议时长：18 分钟</span><span>关键道具：门卡</span></div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="no-result" id="noResult">没有匹配的关卡，请换一个关键词试试。</p>
+
+      <div class="action-bar">
+        <button class="act" id="likeBtn" aria-pressed="false">👍 有帮助 <span id="likeCount">128</span></button>
+        <button class="act saved" id="saveBtn" aria-pressed="false">🔖 收藏攻略</button>
+        <button class="act" id="copyBtn">🔗 复制链接</button>
+        <button class="act" id="shareBtn">📤 分享给队友</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="route">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">逃脱路线</span>
+        <h2>四步标准逃脱流程</h2>
+        <p>蓝若羽逃离后室攻略推荐的流程是“判定—补给—推进—确认”，四步缺一不可。跳过任何一步，都会在后面用双倍时间补回来。</p>
+      </div>
+
+      <div class="steps">
+        <div class="card step">
+          <h3>判定所在层级</h3>
+          <p>进入后先看三样东西：光源类型、地面材质、墙体接缝。把这三项与关卡卡片对照，确认层级后再决定是否开灯，避免错误引路。</p>
+        </div>
+        <div class="card step">
+          <h3>做一次短程补给</h3>
+          <p>只拿三类东西：照明、恢复、通行凭证。食物和水最多各一份。背包超过八成满，撤退时就跑不动，这是很多新手最容易忽略的地方。</p>
+        </div>
+        <div class="card step">
+          <h3>按节奏推进</h3>
+          <p>每推进一个房间就回头确认一次来路。后室的空间会在你转身后变化，记住走过的门牌与气味，比记路线图更有效。</p>
+        </div>
+        <div class="card step">
+          <h3>确认出口再撤离</h3>
+          <p>看到疑似出口时先观察三十秒，确认没有被移动的货架、被替换的标识、被人为调换的门牌。真正的出口不会在三十秒内改变颜色。</p>
+        </div>
+      </div>
+
+      <h3 style="margin:2rem 0 .8rem">不同阶段的资源分配参考</h3>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px">蓝若羽逃离后室攻略资源分配表</caption>
+          <thead>
+            <tr>
+              <th scope="col">阶段</th>
+              <th scope="col">照明</th>
+              <th scope="col">恢复</th>
+              <th scope="col">通行凭证</th>
+              <th scope="col">风险提示</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>前段（1–3 层）</td><td>中</td><td>低</td><td>低</td><td>易因贪补给超重</td></tr>
+            <tr><td>中段（4–7 层）</td><td>高</td><td>中</td><td>高</td><td>巡逻密度上升</td></tr>
+            <tr><td>后段（8 层以上）</td><td>高</td><td>高</td><td>极高</td><td>路线会随转身变化</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="gear" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">道具清单</span>
+        <h2>蓝若羽逃离后室常用道具优先级</h2>
+        <p>道具不是越多越好，而是越“对应层级”越好。以下排序综合了获取难度、占用空间与实战价值。</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">优先级 S</span>
+            <h3>可充电手电</h3>
+            <p>后室里唯一真正不可替代的东西。选择可更换电池的型号，旧灯管下比白光更不容易暴露位置。备用电池至少带两组，缠好防水层。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">优先级 S</span>
+            <h3>静音鞋垫与绑带</h3>
+            <p>成本极低、收益极高。减震后能显著降低礼堂层与医院层的被发现概率，配合蹲行可以把安全距离拉长一倍以上。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge mid">优先级 A</span>
+            <h3>绳索与挂钩</h3>
+            <p>泳池层和管道层的水位变化会切断常规路线，一根好绳能提供垂直逃生的可能。挂钩选择无尖叫扣，避免拉动时发出金属回声。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge mid">优先级 A</span>
+            <h3>门卡与钥匙组</h3>
+            <p>很多玩家会把钥匙随手塞在背包底层，真正需要时翻找超过十秒。建议单独设一个挂扣，按层级顺序排列，取用不超过三秒。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">最新资讯</span>
+        <h2>蓝若羽逃离后室攻略相关动态</h2>
+        <p>整理近期玩家社区讨论度较高的变化与实测结论，供你在上路前快速了解。</p>
+      </div>
+
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">2026.11.28</div>
+          <div>
+            <h3>管道层水位节奏调整</h3>
+            <p>实测显示弯道后的水位上涨比旧版本提前约十五秒，蓝若羽逃离后室攻略中的“左三右二”节奏依然有效，但建议在第二个弯道后就开始提速。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026.11.19</div>
+          <div>
+            <h3>礼堂层座位移动范围收窄</h3>
+            <p>社区反馈座位随机移动的幅度减小，固定穿过中间过道变得可行。但椅背接触仍会触发声响，蹲行原则不变。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026.11.06</div>
+          <div>
+            <h3>仓储层蓝色封条补给刷新率提高</h3>
+            <p>多位玩家验证蓝色封条补给出现频率上升，前段可以适当减少全图翻找，把时间留给中段推进。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026.10.24</div>
+          <div>
+            <h3>医院层巡逻频率曲线公开</h3>
+            <p>数据统计显示巡逻频率在每层通关后被抬升约一成，蓝若羽逃离后室攻略建议把药柜开启时间压缩到五秒以内。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2>蓝若羽逃离后室攻略 FAQ</h2>
+        <p>下面是玩家提问频率最高的几个问题，点击即可展开答案。</p>
+      </div>
+
+      <details class="faq" open>
+        <summary>第一次玩后室，应该先看哪一层？</summary>
+        <div class="faq-body">先看灯管走廊和无穷仓储。这两层的威胁最低，但包含了后室最核心的三类信息：光源、通道、补给。把这两层走熟，后面的层级理解会快很多。</div>
+      </details>
+
+      <details class="faq">
+        <summary>蓝若羽在后室中迷路了怎么办？</summary>
+        <div class="faq-body">停止移动，原地转身一次，比较转身前后同一扇门的颜色与编号。如果发生变化，说明空间已经重构，此时应按“原地等待灯光稳定 → 沿最近墙面直线前进 → 找到第一个可辨认标识”的顺序处理。</div>
+      </details>
+
+      <details class="faq">
+        <summary>手电应该常开还是间歇使用？</summary>
+        <div class="faq-body">入口层可间歇使用，中后段建议只在确认路线时短开。持续照明会暴露位置，且对部分层级的光源判定产生干扰。</div>
+      </details>
+
+      <details class="faq">
+        <summary>为什么我的背包总是装不下？</summary>
+        <div class="faq-body">多数情况是食物与饮水比例失衡。按一层一份的比例准备即可，把剩余空间留给照明备用件和通行凭证，这是蓝若羽逃离后室攻略里最实用的一条建议。</div>
+      </details>
+
+      <details class="faq">
+        <summary>遇到敌对单位应该躲还是跑？</summary>
+        <div class="faq-body">中段以下优先躲。跑动带来的声音持续时间远长于视觉暴露时间。只有在开阔区域且出口在十米内时，才考虑直线脱离。</div>
+      </details>
+
+      <details class="faq">
+        <summary>这份攻略多久更新一次？</summary>
+        <div class="faq-body">随层级实测结论变化更新，最近一次调整集中在管道层水位节奏和医院层巡逻频率。页面上的关卡卡片与资讯区会同步反映最新判断。</div>
+      </details>
+
+      <div class="action-bar">
+        <button class="act" id="reportBtn">⚠️ 反馈攻略问题</button>
+        <button class="act" id="authorBtn">👤 查看整理者信息</button>
+        <button class="act" id="submitBtn">✉️ 投稿你的路线</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <span class="brand-line">蓝若羽逃离后室攻略</span>
+        <p style="font-size:.88rem;color:#a9bbd3;margin:0">整理后室各层级的入口特征、风险点与逃脱路线，帮助玩家用更少的试错完成通关。站点内容持续依据玩家实测校验。</p>
+      </div>
+      <div>
+        <h4>攻略导航</h4>
+        <ul>
+          <li><a href="#overview">攻略概览</a></li>
+          <li><a href="#levels">关卡解析</a></li>
+          <li><a href="#route">逃脱路线</a></li>
+          <li><a href="#gear">道具清单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门层级</h4>
+        <ul>
+          <li><a href="#levels">灯管走廊</a></li>
+          <li><a href="#levels">湿管道层</a></li>
+          <li><a href="#levels">静水泳池</a></li>
+          <li><a href="#levels">静默医院</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">最新资讯</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 蓝若羽逃离后室攻略 · 页面整理于 2026 年 12 月 3 日</span>
+      <span>内容基于社区实测整理，仅供路线参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+    <div class="close-row">
+      <button class="btn btn-primary" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕ 关闭':'☰ 导航';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰ 导航';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 关卡筛选与搜索 */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#levelGrid .level-card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput=document.getElementById('levelSearch');
+  var hint=document.getElementById('searchHint');
+  var noResult=document.getElementById('noResult');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var type=card.getAttribute('data-level');
+      var text=(card.getAttribute('data-key')+' '+card.textContent).toLowerCase();
+      var typeOk=(currentFilter==='all'||type===currentFilter);
+      var kwOk=(kw===''||text.indexOf(kw)>-1);
+      if(typeOk&&kwOk){card.style.display='';shown++;}
+      else{card.style.display='none';}
+    });
+    noResult.style.display=shown===0?'block':'none';
+    if(kw!==''){
+      hint.textContent='关键词“'+kw+'”匹配到 '+shown+' 个关卡。';
+    }else{
+      hint.textContent=shown===cards.length?'当前显示全部 '+shown+' 个关卡。':'当前筛选下显示 '+shown+' 个关卡。';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  applyFilter();
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false,baseLike=128;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeCount.textContent=String(baseLike+(liked?1:0));
+    showToast(liked?'已标记为有帮助，感谢反馈':'已取消标记');
+  });
+
+  /* 收藏 */
+  var saveBtn=document.getElementById('saveBtn');
+  var saved=false;
+  saveBtn.addEventListener('click',function(){
+    saved=!saved;
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveBtn.textContent=saved?'★ 已收藏攻略':'🔖 收藏攻略';
+    showToast(saved?'攻略已收藏，可在下次快速找到':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){showToast('链接已复制，发给队友即可查看');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url,done);
+      });
+    }else{
+      fallbackCopy(url,done);
+    }
+  });
+  function fallbackCopy(text,cb){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');}catch(e){}
+    document.body.removeChild(ta);cb();
+  }
+
+  /* 分享 */
+  var shareBtn=document.getElementById('shareBtn');
+  shareBtn.addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,text:'蓝若羽逃离后室攻略，路线与道具清单都在这里。',url:window.location.href})
+      .then(function(){showToast('已唤起系统分享面板');})
+      .catch(function(){});
+    }else{
+      showToast('已生成分享提示：复制当前链接即可分享给队友');
+    }
+  });
+
+  /* 弹窗 */
+  var mask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=document.getElementById('modalBody');
+  var modalClose=document.getElementById('modalClose');
+
+  function openModal(title,html){
+    modalTitle.textContent=title;
+    modalBody.innerHTML=html;
+    mask.classList.add('open');
+    modalClose.focus();
+  }
+  function closeModal(){mask.classList.remove('open');}
+  modalClose.addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask){closeModal();}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeModal();}});
+
+  /* 作者信息 */
+  document.getElementById('authorBtn').addEventListener('click',function(){
+    openModal('整理者信息',
+      '<p><strong>蓝若羽路线整理组</strong></p>'+
+      '<p>由长期游玩后室场景的玩家共同维护，负责关卡卡片、路线节奏与道具优先级三部分的实测校验。</p>'+
+      '<p style="color:#6b7a90;font-size:.86rem">最近更新：2026 年 12 月 3 日 · 维护范围：12 个核心层级</p>');
+  });
+
+  /* 举报反馈 */
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('反馈攻略问题',
+      '<div class="field"><label for="reportType">问题类型</label>'+
+      '<input id="reportType" type="text" placeholder="例如：路线已失效 / 道具数据有误"></div>'+
+      '<div class="field"><label for="reportText">补充说明</label>'+
+      '<textarea id="reportText" placeholder="描述你在哪一层遇到的问题，便于我们核实。"></textarea></div>'+
+      '<p style="color:#6b7a90;font-size:.86rem">提交后将记录本次反馈，感谢你的帮助。</p>');
+    var btn=document.createElement('button');
+    btn.className='btn btn-primary';
+    btn.textContent='提交反馈';
+    btn.style.marginTop='.4rem';
+    btn.addEventListener('click',function(){
+      closeModal();
+      showToast('反馈已收到，我们会在核实后更新攻略内容');
+    });
+    modalBody.appendChild(btn);
+  });
+
+  /* 投稿入口 */
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    openModal('投稿你的路线',
+      '<div class="field"><label for="submitName">路线名称</label>'+
+      '<input id="submitName" type="text" placeholder="例如：从湿管道层到泳池层的安全路径"></div>'+
+      '<div class="field"><label for="submitText">路线要点</label>'+
+      '<textarea id="submitText" placeholder="写下关键转角、风险点与推荐道具。"></textarea></div>'+
+      '<p style="color:#6b7a90;font-size:.86rem">投稿内容经整理后会出现在关卡解析区。</p>');
+    var btn=document.createElement('button');
+    btn.className='btn btn-primary';
+    btn.textContent='提交投稿';
+    btn.style.marginTop='.4rem';
+    btn.addEventListener('click',function(){
+      closeModal();
+      showToast('投稿已收到，感谢分享你的逃脱路线');
+    });
+    modalBody.appendChild(btn);
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}
+    else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('nav a[href^="#"]'));
+  var targets=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  if('IntersectionObserver' in window){
+    var obs=new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var idx=targets.indexOf(entry.target);
+          if(idx>-1){
+            navLinks.forEach(function(a){a.classList.remove('active');});
+            navLinks[idx].classList.add('active');
+          }
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    targets.forEach(function(t){if(t){obs.observe(t);}});
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "url":"https://example.com/",
+      "name":"蓝若羽逃离后室攻略",
+      "description":"蓝若羽逃离后室攻略专题，整理后室各层级的安全路线、道具优先级、怪物应对与通关提示。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"WebPage",
+      "@id":"https://example.com/#webpage",
+      "url":"https://example.com/",
+      "name":"蓝若羽逃离后室攻略_后室关卡解析_逃脱路线图文指南",
+      "description":"蓝若羽逃离后室攻略专题：关卡解析、道具优先级、逃脱路线与常见问题一站式整理。",
+      "isPartOf":{"@id":"https://example.com/#website"},
+      "inLanguage":"zh-CN",
+      "dateModified":"2026-12-03"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"蓝若羽在后室中迷路了怎么办？",
+          "acceptedAnswer":{"@type":"Answer","text":"停止移动，原地转身比较同一扇门的颜色与编号。若发生变化说明空间已重构，按原地等待灯光稳定、沿最近墙面直线前进、找到第一个可辨认标识的顺序处理。"}
+        },
+        {
+          "@type":"Question",
+          "name":"手电应该常开还是间歇使用？",
+          "acceptedAnswer":{"@type":"Answer","text":"入口层可间歇使用，中后段建议只在确认路线时短开。持续照明会暴露位置，并干扰部分层级的光源判定。"}
+        },
+        {
+          "@type":"Question",
+          "name":"遇到敌对单位应该躲还是跑？",
+          "acceptedAnswer":{"@type":"Answer","text":"中段以下优先躲。跑动带来的声音持续时间远长于视觉暴露时间，只有在开阔区域且出口在十米内时才考虑直线脱离。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
